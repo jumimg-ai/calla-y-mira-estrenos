@@ -1,0 +1,38 @@
+[
+ {
+  "from": "2026-12-17T00:00:00+01:00",
+  "to": "2026-12-21T00:00:00+01:00",
+  "t": "Vengadores: Doomsday",
+  "v": "bad",
+  "es": {
+   "abuela": "Este finde estrenan «Vengadores: Doomsday». Dicen los entendidos que mucho ruido y pocas nueces, prenda.",
+   "nino": "¡Han estrenado los Vengadores nuevos! Pero los mayores dicen que es un lío. Yo también me lío.",
+   "cunado": "¿«Vengadores: Doomsday»? Ni se te ocurra. La crítica la ha puesto fina, y yo ya lo sabía.",
+   "narrador": "Estreno en la sabana: «Vengadores: Doomsday». Gran estampida y poca presa, según los expertos."
+  },
+  "en": {
+   "abuela": "This weekend «Avengers: Doomsday» opens. The critics say it's all noise and no substance, pet.",
+   "nino": "The new Avengers are out! But grown-ups say it's a big mess. I get muddled too.",
+   "cunado": "«Avengers: Doomsday»? Don't even think about it. Critics tore it apart, and I knew it.",
+   "narrador": "Premiere on the savannah: «Avengers: Doomsday». A great stampede, little prey, say the experts."
+  }
+ },
+ {
+  "from": "2026-12-17T00:00:00+01:00",
+  "to": "2026-12-21T00:00:00+01:00",
+  "t": "Dune: Parte Tres",
+  "v": "good",
+  "es": {
+   "abuela": "Y «Dune: Parte Tres», que dicen que es muy buena. Pantalla grande y una mantita, criatura.",
+   "nino": "¡Ha salido Dune 3! Hay gusanos de arena gigantes. Yo hago gusanos de plastilina.",
+   "cunado": "Este finde, «Dune: Parte Tres» en pantalla grande. No es la mejor de las tres, pero cumple. Hazme caso.",
+   "narrador": "En el desierto de las salas, «Dune: Parte Tres». Los críticos aprueban la migración final."
+  },
+  "en": {
+   "abuela": "And «Dune: Part Three», they say it's very good. Big screen and a blanket, poppet.",
+   "nino": "Dune 3 is out! There are giant sand worms. I make worms out of playdough.",
+   "cunado": "This weekend, «Dune: Part Three» on the big screen. Not the best of the three, but it delivers. Trust me.",
+   "narrador": "In the desert of cinemas, «Dune: Part Three». The critics approve the final migration."
+  }
+ }
+]
